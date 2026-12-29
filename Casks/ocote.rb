@@ -1,6 +1,6 @@
 cask "ocote" do
-  version "0.6.0"
-  sha256 "d4574586d0c00406d31747a6dc1a970a40a595cfc3c304676f13cd8ddb0d3b15"
+  version "1.0.2"
+  sha256 "942ab5b2d0ae4d035c4c1c82022a859c29465816b23a5f44f9081df7202bdf44"
 
   url "https://github.com/Teshre/Ocote/releases/download/v#{version}/Ocote_#{version}_aarch64.dmg",
       verified: "github.com/Teshre/Ocote/"
